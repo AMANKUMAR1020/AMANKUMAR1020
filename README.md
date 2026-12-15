@@ -20,10 +20,10 @@
 </div>
 
 ## 🚀 **About Me**
-- 🔭 Working on **[Full Stack Next.js](https://github.com/AMANKUMAR1020/full_stack_nextjs)**
-- 🌱 Learning **Kubernetes**, **AWS**, **DevOps**
-- 💻 Expert in **DSA**, **JavaScript**, **C++**, **React**, **Node.js**, **Next.js**, **SQL**
-- ⚡ Fun fact: *Love solving complex problems and building scalable apps!*
+- 🔭 Working on **[Deployment](https://github.com/AMANKUMAR1020/null)**
+- 🌱 Learning **Deep Learning**, **AWS**, **DevOps**
+- 💻 Expert in **DSA**, **Java**, **PostgresSQL**, **AWS**
+- ⚡ Fun fact: *you can create new object without using 'new' keyword, by clonning object*
 
 ## 📫 **Connect With Me**
 <div align="center">
@@ -80,7 +80,7 @@
 
 ## 🛠️ **Tech Stack**
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,postgres,aws,docker,kubernetes,git,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,spring,postgres,aws,docker,git" />
 </div>
 
 ## 📊 **GitHub Stats**
